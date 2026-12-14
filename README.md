@@ -5,7 +5,7 @@
 [![OpenSSF Scorecard](https://api.securityscorecards.dev/projects/github.com/SpliceFS/homebrew-tap/badge)](https://scorecard.dev/viewer/?uri=github.com/SpliceFS/homebrew-tap)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-The Homebrew formulas for [SpliceFS](https://splicefs.org) on macOS: `splicefs-server`
+The Homebrew formulas for [SpliceFS](https://bluerival.com/oss/splicefs) on macOS: `splicefs-server`
 (the programs `splicefsd` and `splicefsdctl`) and `splicefs-client` (the programs `splicefs`
 and `splicefsctl`).
 
