@@ -1,6 +1,6 @@
 class SplicefsClient < Formula
   desc "Mounts a read-only folder whose files stream from several servers at once"
-  homepage "https://splicefs.org"
+  homepage "https://bluerival.com/oss/splicefs"
   # The two lines url and sha256 are rewritten by scripts/update-formulas.sh when a
   # program is released. Do not edit them by hand.
   url "https://github.com/SpliceFS/client/archive/refs/tags/v0.5.53.tar.gz"

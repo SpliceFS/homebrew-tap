@@ -1,6 +1,6 @@
 class SplicefsServer < Formula
   desc "Serves read-only folders in blocks so clients can read from several servers"
-  homepage "https://splicefs.org"
+  homepage "https://bluerival.com/oss/splicefs"
   # The two lines url and sha256 are rewritten by scripts/update-formulas.sh when a
   # program is released. Do not edit them by hand.
   url "https://github.com/SpliceFS/server/archive/refs/tags/v0.10.0.tar.gz"
